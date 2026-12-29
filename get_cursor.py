@@ -1,5 +1,5 @@
-import pyautogui
+"""import pyautogui
 
 while True :
     a = pyautogui.position()
-    print(a)
+    print(a)"""
